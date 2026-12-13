@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Juego de memoria: encontrá todas las parejas.">
+    <title>Juego de parejas</title>
+</button>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌿 Juego de Parejas 🌿</h1>
+        <p>Encontrá las 15 parejas de animales</p>
+    </header>
+
+    <main>
+
+        <section class="game">
+
+           <div class="game__info">
+
+    <div class="info-card">
+        <span class="info-card__icon">⏱️</span>
+        <div>
+            <p>Tiempo</p>
+            <span id="tiempo">00:00</span>
+        </div>
+    </div>
+
+    <div class="info-card">
+        <span class="info-card__icon">🔄</span>
+        <div>
+            <p>Movimientos</p>
+            <span id="movimientos">0</span>
+        </div>
+    </div>
+
+    </div>
+
+              <div class="reinicio-superior">
+                <button id="reiniciar-arriba" type="button">
+                    Reiniciar juego
+                </button>
+            </div>
+
+
+            <div id="tablero" class="game__board">
+                <!-- JavaScript generará las 30 tarjetas -->
+            </div>
+
+            <p id="resultado"></p>
+
+            <button id="reiniciar" type="button">
+                Reiniciar juego
+            </button>
+
+            <!-- Ventana de victoria -->
+            <div id="modal-victoria" class="modal">
+
+                <div class="modal__contenido">
+
+                    <h2>🏆 ¡GANASTE!</h2>
+
+                    <p>¡Encontraste todas las parejas!</p>
+
+                    <p id="resultado-final"></p>
+
+                    <button id="jugar-nuevamente">
+                        Jugar nuevamente
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>
